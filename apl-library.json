@@ -1,20 +1,20 @@
 {
-  "name": "yake",
-  "package": "yake",
-  "version": "1.0.0",
-  "title": "مكتبة yake — مكتبة yake للغة APL للغة APL",
-  "description": "مكتبة yake للغة APL. كلمات عربية للغة APL تلف حزمة yake.",
-  "entry": "yake_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "yake"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "yake"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-yake"
+ "name": "yake",
+ "package": "yake",
+ "version": "1.0.0",
+ "title": "مكتبة yake للغة APL",
+ "description": "مكتبة yake للغة APL. كلمات عربية للغة APL تلف حزمة yake.",
+ "entry": "yake_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "yake"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "yake"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-yake"
 }
