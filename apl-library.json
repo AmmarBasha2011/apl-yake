@@ -3,7 +3,7 @@
  "package": "yake",
  "version": "1.0.0",
  "title": "مكتبة yake للغة APL",
- "description": "مكتبة yake للغة APL. كلمات عربية للغة APL تلف حزمة yake.",
+ "description": "استخراج الكلمات المفتاحية من النصوص بأسماء عربية: الأوزان والترشيح.",
  "entry": "yake_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
